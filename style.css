@@ -1,62 +1,95 @@
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 body {
-margin: 0;
-font-family: Arial, sans-serif;
-background: #f4f6f8;
-color: #202124;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #202124;
 }
 header {
-background: #1f2937;
-color: white;
-text-align: center;
-padding: 28px;
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 28px;
 }
 main {
-width: 90%;
-max-width: 1000px;
-margin: 25px auto;
+  width: 90%;
+  max-width: 1000px;
+  margin: 25px auto;
 }
 .panel {
-
-background: white;
-border-radius: 12px;
-padding: 22px;
-margin-bottom: 20px;
-box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  background: white;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
 }
 .toolbar {
-display: flex;
-justify-content: space-between;
-align-items: center;
-gap: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
 }
 button {
-border: none;
-border-radius: 7px;
-padding: 10px 16px;
-cursor: pointer;
+  border: none;
+  border-radius: 7px;
+  padding: 10px 16px;
+  cursor: pointer;
 }
 .stats {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
 }
-.stat, .task {
-border: 1px solid #d8dee4;
-border-radius: 9px;
-padding: 14px;
+.stat,
+.task {
+  border: 1px solid #d8dee4;
+  border-radius: 9px;
+  padding: 14px;
 }
 .tasks {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
 }
-.priority-3 { border-left: 6px solid #b42318; }
-.priority-2 { border-left: 6px solid #d97706; }
-.priority-1 { border-left: 6px solid #15803d; }
-.error { color: #b42318; font-weight: bold; }
+.priority-3 {
+  border-left: 6px solid #b42318;
+}
+.priority-2 {
+  border-left: 6px solid #d97706;
+}
+.priority-1 {
+  border-left: 6px solid #15803d;
+}
+.status-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.status-done {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+.status-in_progress {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+.status-new {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+}
+.error {
+  color: #b42318;
+  font-weight: bold;
+}
 footer {
-text-align: center;
-padding: 20px;
-color: #555;
+  text-align: center;
+  padding: 20px;
+  color: #555;
 }
