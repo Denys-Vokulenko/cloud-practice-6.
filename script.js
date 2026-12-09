@@ -1,4 +1,4 @@
-const API_BASE = "https://cloud-practice-6-api.den-vok2005.workers.dev/";
+const API_BASE = "https://cloud-practice-6-api.den-vok2005.workers.dev";
 const tasksContainer = document.getElementById("tasks");
 const statsContainer = document.getElementById("stats");
 const message = document.getElementById("message");
